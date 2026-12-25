@@ -1,0 +1,39 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net10.0-windows</TargetFramework>
+    <UseWindowsForms>true</UseWindowsForms>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <RootNamespace>RenkTuzagi</RootNamespace>
+    <AssemblyName>RenkTuzagi</AssemblyName>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Microsoft.Data.Sqlite" Version="10.0.15" />
+    <PackageReference Include="WinForms.DataVisualization" Version="1.10.2" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Compile Update="Forms\LoginForm.cs"><SubType>Form</SubType></Compile>
+    <Compile Update="Forms\RegisterForm.cs"><SubType>Form</SubType></Compile>
+    <Compile Update="Forms\MainMenuForm.cs"><SubType>Form</SubType></Compile>
+    <Compile Update="Forms\GameForm.cs"><SubType>Form</SubType></Compile>
+    <Compile Update="Forms\ResultsForm.cs"><SubType>Form</SubType></Compile>
+    <Compile Update="Forms\HistoryForm.cs"><SubType>Form</SubType></Compile>
+
+    <Compile Update="Forms\LoginForm.Designer.cs"><DependentUpon>LoginForm.cs</DependentUpon></Compile>
+    <Compile Update="Forms\RegisterForm.Designer.cs"><DependentUpon>RegisterForm.cs</DependentUpon></Compile>
+    <Compile Update="Forms\MainMenuForm.Designer.cs"><DependentUpon>MainMenuForm.cs</DependentUpon></Compile>
+    <Compile Update="Forms\GameForm.Designer.cs"><DependentUpon>GameForm.cs</DependentUpon></Compile>
+    <Compile Update="Forms\ResultsForm.Designer.cs"><DependentUpon>ResultsForm.cs</DependentUpon></Compile>
+    <Compile Update="Forms\HistoryForm.Designer.cs"><DependentUpon>HistoryForm.cs</DependentUpon></Compile>
+
+    <EmbeddedResource Update="Forms\LoginForm.resx"><DependentUpon>LoginForm.cs</DependentUpon></EmbeddedResource>
+    <EmbeddedResource Update="Forms\RegisterForm.resx"><DependentUpon>RegisterForm.cs</DependentUpon></EmbeddedResource>
+    <EmbeddedResource Update="Forms\MainMenuForm.resx"><DependentUpon>MainMenuForm.cs</DependentUpon></EmbeddedResource>
+    <EmbeddedResource Update="Forms\GameForm.resx"><DependentUpon>GameForm.cs</DependentUpon></EmbeddedResource>
+    <EmbeddedResource Update="Forms\ResultsForm.resx"><DependentUpon>ResultsForm.cs</DependentUpon></EmbeddedResource>
+    <EmbeddedResource Update="Forms\HistoryForm.resx"><DependentUpon>HistoryForm.cs</DependentUpon></EmbeddedResource>
+  </ItemGroup>
+</Project>
